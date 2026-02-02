@@ -207,10 +207,10 @@ The analysis generates 6 comprehensive visualizations:
 
 ## 📞 Contact Information
 
-**Candidate**: [Your Name]
-**Email**: [Your Email]
-**GitHub**: [Your GitHub Profile]
-**LinkedIn**: [Your LinkedIn Profile]
+**Candidate**: Kavya Kattubadi
+**Email**: kavyakattubadi03@gmail.com
+**GitHub**: https://github.com/KavyaKattubadi
+**LinkedIn**: https://www.linkedin.com/in/kavya-kattubadi-620635291/
 
 **Submission**:
 - To: saami@primetrade.ai, nagasai@primetrade.ai, chetan@primetrade.ai
